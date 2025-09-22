@@ -1,6 +1,10 @@
+import java.util.ArrayList;
+import java.util.HashMap;
+
 abstract class Product {
 
-
+    private static final ArrayList<Product> allProducts = new ArrayList<>();
+    private static final HashMap<String, Integer> productStock = new HashMap<>();
     private String name;
     private double price;
 
@@ -28,6 +32,22 @@ abstract class Product {
     public void setName(String name) {
         if(name != null && !name.isEmpty()) {
             this.name = name;
+        }
+    }
+
+    public static ArrayList<Product> getAllProducts() {
+        return allProducts;
+    }
+
+    public static HashMap<String, Integer> getProductStock() {
+        return productStock;
+    }
+
+
+    public static void addProduct(Product product, int stock) {
+        if(product != null && stock >= 0) {
+            allProducts.add(product);
+            productStock.put(product.getName(), stock);
         }
     }
 
