@@ -11,7 +11,7 @@ public class Food extends Product {
 
     @Override
     public String getDescription() {
-        return "Food: " + getName() + ", Price: $" + getPrice() + ", Weight: " + weight + "kg, Calories: " + calories + "kcal";
+        return "Alimento: " + getName() + ", Precio: $" + getPrice() + ", Peso: " + weight + "kg, Calorías: " + calories + "kcal";
     }
 
     public double getWeight() {

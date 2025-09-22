@@ -10,7 +10,7 @@ public class Appliance extends Product {
 
     @Override
     public String getDescription() {
-        return "Appliance: " + getName() + ", Price: $" + getPrice() + ", Brand: " + brand + ", Model: " + model;
+        return "Electrodoméstico: " + getName() + ", Precio: $" + getPrice() + ", Marca: " + brand + ", Modelo: " + model;
     }
 
     public String getBrand() {

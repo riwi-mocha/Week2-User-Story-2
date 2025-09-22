@@ -51,4 +51,14 @@ abstract class Product {
         }
     }
 
+
+   public static void reduceStock(String productName, int quantity) {
+       if (productStock.containsKey(productName)) {
+           int currentStock = productStock.get(productName);
+           if (currentStock >= quantity) {
+               productStock.put(productName, currentStock - quantity);
+           }
+       }
+   }
+
 }
